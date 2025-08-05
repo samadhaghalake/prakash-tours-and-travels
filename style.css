@@ -1,0 +1,65 @@
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+}
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header img {
+    width: 120px;
+    height: auto;
+    border-radius: 10px;
+}
+header h1 {
+    margin: 10px 0 5px;
+}
+header h2 {
+    margin: 5px 0;
+    font-weight: 400;
+}
+.contact-buttons button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contact-buttons .call { background-color: #28a745; color: white; }
+.contact-buttons .whatsapp { background-color: #25d366; color: white; }
+.contact-buttons .email { background-color: #17a2b8; color: white; }
+.contact-buttons .direction { background-color: #ffc107; color: white; }
+section {
+    padding: 20px;
+}
+section h3 {
+    color: #007bff;
+}
+.footer-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #007bff;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    color: white;
+}
+.footer-nav div {
+    cursor: pointer;
+}
+.floating-whatsapp {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    z-index: 1000;
+}
+.floating-whatsapp img {
+    width: 60px;
+}
